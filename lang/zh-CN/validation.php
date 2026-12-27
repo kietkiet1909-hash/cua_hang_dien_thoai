@@ -1,0 +1,21 @@
+<?php
+return [
+    'required' => '请填写“:field”。',
+    'max' => '“:field”最多 :n 个字符。',
+    'min' => '“:field”至少 :n 个字符。',
+    'bytes' => '“:field”过长（最多 :n 字节）。',
+    'email' => '“:field”格式不正确。',
+    'phone' => '“:field”须为越南手机号码，例如 0912345678。',
+    'int' => '“:field”须为整数。',
+    'decimal' => '“:field”须为最多一位小数的数字，例如 6.1。',
+    'between' => '“:field”须在 :min 到 :max 之间。',
+    'in' => '“:field”的值无效。',
+    'date' => '“:field”不是有效日期。',
+    'hex' => '“:field”的格式应为 #1a2b3c。',
+    'slug' => '“:field”只能包含小写字母、数字和连字符。',
+    'sku' => '“:field”只能包含字母、数字和连字符。',
+    'same' => '两次输入的密码不一致。',
+    'taken' => '“:field”已被使用。',
+    'email_taken' => '该邮箱已注册。',
+    'current_password' => '当前密码不正确。',
+];

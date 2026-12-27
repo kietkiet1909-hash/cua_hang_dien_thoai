@@ -1,0 +1,22 @@
+<?php
+return [
+    'order.status' => 'Изменён статус заказа',
+    'stock.adjust' => 'Изменён остаток',
+    'product.create' => 'Добавлен товар',
+    'product.update' => 'Изменён товар',
+    'product.delete' => 'Удалён товар',
+    'variant.create' => 'Добавлена версия',
+    'variant.update' => 'Изменена версия',
+    'variant.delete' => 'Удалена версия',
+    'image.create' => 'Добавлено фото',
+    'image.delete' => 'Удалено фото',
+    'brand.save' => 'Сохранён бренд',
+    'brand.delete' => 'Удалён бренд',
+    'color.save' => 'Сохранён цвет',
+    'color.delete' => 'Удалён цвет',
+    'review.visible' => 'Показан отзыв',
+    'review.hidden' => 'Скрыт отзыв',
+    'user.create' => 'Добавлен аккаунт',
+    'user.update' => 'Изменён аккаунт',
+    'user.access' => 'Изменена роль или статус аккаунта',
+];

@@ -1,0 +1,22 @@
+<?php
+return [
+    'order.status' => '注文の状態を変更',
+    'stock.adjust' => '在庫を調整',
+    'product.create' => '商品を追加',
+    'product.update' => '商品を編集',
+    'product.delete' => '商品を削除',
+    'variant.create' => 'モデルを追加',
+    'variant.update' => 'モデルを編集',
+    'variant.delete' => 'モデルを削除',
+    'image.create' => '画像を追加',
+    'image.delete' => '画像を削除',
+    'brand.save' => 'ブランドを保存',
+    'brand.delete' => 'ブランドを削除',
+    'color.save' => '色を保存',
+    'color.delete' => '色を削除',
+    'review.visible' => 'レビューを表示',
+    'review.hidden' => 'レビューを非表示',
+    'user.create' => 'アカウントを追加',
+    'user.update' => 'アカウントを編集',
+    'user.access' => 'アカウントの権限または状態を変更',
+];

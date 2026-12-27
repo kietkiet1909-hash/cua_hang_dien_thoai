@@ -1,0 +1,10 @@
+# Mọi request vào thư mục dự án đều được chuyển vào public/.
+# Nhờ vậy .env, app/, storage/... không truy cập được từ trình duyệt.
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>

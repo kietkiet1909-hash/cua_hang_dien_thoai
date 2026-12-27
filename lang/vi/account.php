@@ -1,0 +1,20 @@
+<?php
+return [
+    'menu' => 'Tài khoản',
+    'my_orders' => 'Đơn hàng của tôi',
+    'profile' => 'Hồ sơ',
+    'track_order' => 'Theo dõi đơn hàng',
+    'contact_info' => 'Thông tin liên hệ',
+    'change_password' => 'Đổi mật khẩu',
+    'password_note' => 'Sau khi đổi, các thiết bị khác sẽ bị đăng xuất.',
+    'no_orders' => 'Bạn chưa có đơn hàng nào',
+    'and_more' => 'và :n mẫu khác',
+    'item_count' => ':n máy',
+    'order_title' => 'Đơn hàng :code',
+    'placed_at' => 'Đặt lúc :time',
+    'items' => 'Sản phẩm',
+    'history' => 'Lịch sử đơn hàng',
+    'cancel_order' => 'Hủy đơn hàng',
+    'cancel_note' => 'Bạn hủy được đơn khi đơn còn chờ xác nhận.',
+    'cancel_confirm' => 'Hủy đơn hàng này? Bạn không thể khôi phục sau khi hủy.',
+];

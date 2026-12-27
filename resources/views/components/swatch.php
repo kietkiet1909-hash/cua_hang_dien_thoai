@@ -1,0 +1,1 @@
+<svg class="swatch" viewBox="0 0 20 20" <?= isset($label) ? 'role="img" aria-label="' . e($label) . '"' : 'aria-hidden="true"' ?>><circle cx="10" cy="10" r="9" fill="<?= e($hex) ?>" stroke="#98a2b3" stroke-width="1"/></svg>

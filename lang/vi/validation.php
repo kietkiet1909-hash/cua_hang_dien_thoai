@@ -1,0 +1,21 @@
+<?php
+return [
+    'required' => 'Hãy nhập “:field”.',
+    'max' => '“:field” dài tối đa :n ký tự.',
+    'min' => '“:field” cần ít nhất :n ký tự.',
+    'bytes' => '“:field” quá dài (tối đa :n byte).',
+    'email' => '“:field” chưa đúng định dạng.',
+    'phone' => '“:field” phải là số di động Việt Nam, ví dụ 0912345678.',
+    'int' => '“:field” phải là số nguyên.',
+    'decimal' => '“:field” phải là số có tối đa một chữ số thập phân, ví dụ 6.1.',
+    'between' => '“:field” phải từ :min đến :max.',
+    'in' => 'Giá trị của “:field” không hợp lệ.',
+    'date' => '“:field” không phải ngày hợp lệ.',
+    'hex' => '“:field” phải có dạng #1a2b3c.',
+    'slug' => '“:field” chỉ gồm chữ thường không dấu, số và gạch ngang.',
+    'sku' => '“:field” chỉ gồm chữ không dấu, số và gạch ngang.',
+    'same' => 'Hai mật khẩu không giống nhau.',
+    'taken' => '“:field” đã được dùng.',
+    'email_taken' => 'Email này đã có tài khoản.',
+    'current_password' => 'Mật khẩu hiện tại không đúng.',
+];

@@ -1,0 +1,20 @@
+<?php
+return [
+    'menu' => 'アカウント',
+    'my_orders' => '注文履歴',
+    'profile' => 'プロフィール',
+    'track_order' => '注文状況の確認',
+    'contact_info' => '連絡先',
+    'change_password' => 'パスワードを変更',
+    'password_note' => '変更すると、ほかの端末ではログアウトされます。',
+    'no_orders' => 'まだ注文がありません',
+    'and_more' => 'ほか :n 機種',
+    'item_count' => ':n 台',
+    'order_title' => '注文 :code',
+    'placed_at' => '注文日時：:time',
+    'items' => '商品',
+    'history' => '注文の経過',
+    'cancel_order' => '注文をキャンセル',
+    'cancel_note' => '確認待ちの間はキャンセルできます。',
+    'cancel_confirm' => 'この注文をキャンセルしますか？取り消した注文は元に戻せません。',
+];

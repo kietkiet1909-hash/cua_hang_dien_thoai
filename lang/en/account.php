@@ -1,0 +1,20 @@
+<?php
+return [
+    'menu' => 'Account',
+    'my_orders' => 'My orders',
+    'profile' => 'Profile',
+    'track_order' => 'Track an order',
+    'contact_info' => 'Contact details',
+    'change_password' => 'Change password',
+    'password_note' => 'Your other devices will be logged out after the change.',
+    'no_orders' => 'You have no orders yet',
+    'and_more' => 'and other models: :n',
+    'item_count' => 'Units: :n',
+    'order_title' => 'Order :code',
+    'placed_at' => 'Placed on :time',
+    'items' => 'Items',
+    'history' => 'Order history',
+    'cancel_order' => 'Cancel order',
+    'cancel_note' => 'You can cancel while the order is still awaiting confirmation.',
+    'cancel_confirm' => 'Cancel this order? This cannot be undone.',
+];

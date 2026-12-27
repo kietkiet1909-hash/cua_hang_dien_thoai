@@ -1,0 +1,22 @@
+<?php
+return [
+    'order.status' => 'Changed order status',
+    'stock.adjust' => 'Adjusted stock',
+    'product.create' => 'Added product',
+    'product.update' => 'Edited product',
+    'product.delete' => 'Deleted product',
+    'variant.create' => 'Added version',
+    'variant.update' => 'Edited version',
+    'variant.delete' => 'Deleted version',
+    'image.create' => 'Added image',
+    'image.delete' => 'Deleted image',
+    'brand.save' => 'Saved brand',
+    'brand.delete' => 'Deleted brand',
+    'color.save' => 'Saved color',
+    'color.delete' => 'Deleted color',
+    'review.visible' => 'Showed review',
+    'review.hidden' => 'Hid review',
+    'user.create' => 'Added account',
+    'user.update' => 'Edited account',
+    'user.access' => 'Changed account role or status',
+];

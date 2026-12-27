@@ -1,0 +1,22 @@
+<?php
+return [
+    'order.status' => 'Đổi trạng thái đơn',
+    'stock.adjust' => 'Điều chỉnh tồn kho',
+    'product.create' => 'Thêm sản phẩm',
+    'product.update' => 'Sửa sản phẩm',
+    'product.delete' => 'Xóa sản phẩm',
+    'variant.create' => 'Thêm phiên bản',
+    'variant.update' => 'Sửa phiên bản',
+    'variant.delete' => 'Xóa phiên bản',
+    'image.create' => 'Thêm ảnh',
+    'image.delete' => 'Xóa ảnh',
+    'brand.save' => 'Lưu hãng',
+    'brand.delete' => 'Xóa hãng',
+    'color.save' => 'Lưu màu',
+    'color.delete' => 'Xóa màu',
+    'review.visible' => 'Hiện đánh giá',
+    'review.hidden' => 'Ẩn đánh giá',
+    'user.create' => 'Thêm tài khoản',
+    'user.update' => 'Sửa tài khoản',
+    'user.access' => 'Đổi vai trò hoặc trạng thái tài khoản',
+];

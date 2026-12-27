@@ -1,0 +1,21 @@
+<?php
+return [
+    'required' => 'Fill in “:field”.',
+    'max' => '“:field” can have at most :n characters.',
+    'min' => '“:field” needs at least :n characters.',
+    'bytes' => '“:field” is too long (at most :n bytes).',
+    'email' => '“:field” is not in the right format.',
+    'phone' => '“:field” must be a Vietnamese mobile number, for example 0912345678.',
+    'int' => '“:field” must be a whole number.',
+    'decimal' => '“:field” must be a number with at most one decimal place, for example 6.1.',
+    'between' => '“:field” must be from :min to :max.',
+    'in' => 'The value of “:field” is not valid.',
+    'date' => '“:field” is not a valid date.',
+    'hex' => '“:field” must look like #1a2b3c.',
+    'slug' => '“:field” can only contain lowercase letters, digits and hyphens.',
+    'sku' => '“:field” can only contain letters, digits and hyphens.',
+    'same' => 'The two passwords do not match.',
+    'taken' => '“:field” is already in use.',
+    'email_taken' => 'This email already has an account.',
+    'current_password' => 'The current password is incorrect.',
+];

@@ -1,0 +1,20 @@
+<?php
+return [
+    'menu' => '账号',
+    'my_orders' => '我的订单',
+    'profile' => '个人资料',
+    'track_order' => '订单跟踪',
+    'contact_info' => '联系方式',
+    'change_password' => '修改密码',
+    'password_note' => '修改后，其他设备将退出登录。',
+    'no_orders' => '您还没有订单',
+    'and_more' => '等另外 :n 款',
+    'item_count' => ':n 台',
+    'order_title' => '订单 :code',
+    'placed_at' => '下单时间：:time',
+    'items' => '商品',
+    'history' => '订单记录',
+    'cancel_order' => '取消订单',
+    'cancel_note' => '订单待确认期间可以取消。',
+    'cancel_confirm' => '确定取消此订单吗？取消后无法恢复。',
+];

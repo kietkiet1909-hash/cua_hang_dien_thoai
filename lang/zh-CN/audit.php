@@ -1,0 +1,22 @@
+<?php
+return [
+    'order.status' => '更改订单状态',
+    'stock.adjust' => '调整库存',
+    'product.create' => '添加商品',
+    'product.update' => '编辑商品',
+    'product.delete' => '删除商品',
+    'variant.create' => '添加版本',
+    'variant.update' => '编辑版本',
+    'variant.delete' => '删除版本',
+    'image.create' => '添加图片',
+    'image.delete' => '删除图片',
+    'brand.save' => '保存品牌',
+    'brand.delete' => '删除品牌',
+    'color.save' => '保存颜色',
+    'color.delete' => '删除颜色',
+    'review.visible' => '显示评价',
+    'review.hidden' => '隐藏评价',
+    'user.create' => '添加账号',
+    'user.update' => '编辑账号',
+    'user.access' => '更改账号角色或状态',
+];

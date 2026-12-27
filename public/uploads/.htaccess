@@ -1,0 +1,8 @@
+# File tải lên chỉ được phục vụ như ảnh tĩnh, không bao giờ được thực thi.
+Options -Indexes -ExecCGI
+<IfModule php_module>
+    php_flag engine off
+</IfModule>
+<FilesMatch "^(?!.*\.(jpg|png|webp)$).+">
+    Require all denied
+</FilesMatch>
